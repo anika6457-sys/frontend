@@ -8,11 +8,13 @@ function CombinedFragment() {
   return (
     <>
       <h2>My Item List</h2>
+
       <ul>
         {items.map((item) => (
           <li key={item.id}>{item.name}</li>
         ))}
       </ul>
+
       <p>Total: {items.length} items</p>
     </>
   );
